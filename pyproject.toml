@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "warpline"
+version = "0.2.0"
+description = "Git-native Experiment DAG, GPU Profiler Evidence Ledger, Anti-Tamper Gate & MCP Server for AI Infra Coding Agents"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+keywords = ["gpu", "cuda", "triton", "ai-infra", "llm-agent", "mcp", "nsys", "ncu", "experiment-tracking", "rsi"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: System :: Hardware",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+warpline = "warpline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["warpline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -184,7 +184,7 @@ class GitBackend:
         self,
         base_ref: Optional[str],
         head_ref: str,
-        max_chars: int = 28000,
+        max_chars: int = 300000,
     ) -> Tuple[str, str]:
         """Return (diff_stat, unified_diff) between any two commits/refs (including reverted ones)."""
         if not base_ref:
